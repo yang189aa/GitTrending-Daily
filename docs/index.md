@@ -1,4 +1,4 @@
-# 📊 GitHub Trending 日报 — 2026-12-31 (周四)
+# 📊 GitHub Trending 日报 — 2027-01-01 (周五)
 
 > 每日自动更新 · 数据来源: [GitHub](https://github.com/trending)
 
@@ -9,7 +9,7 @@
 > Master programming by recreating your favorite technologies from scratch.
 
 
-🔤 **Markdown** · ⭐ **572,405** · 🍴 **53,332**
+🔤 **Markdown** · ⭐ **572,671** · 🍴 **53,351**
 
 🏷️ `awesome-list` `free` `programming` `tutorial-code` `tutorial-exercises` `tutorials`
 
@@ -19,7 +19,7 @@
 > Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 
 
-🔤 **TypeScript** · ⭐ **517,438** · 🍴 **122,293**
+🔤 **TypeScript** · ⭐ **518,530** · 🍴 **122,426**
 
 🏷️ `agent-skills` `ai` `android` `blood` `claude-code` `cli`
 
@@ -29,7 +29,7 @@
 > A collective list of free APIs
 
 
-🔤 **Python** · ⭐ **507,439** · 🍴 **58,088**
+🔤 **Python** · ⭐ **507,644** · 🍴 **58,145**
 
 🏷️ `api` `apis` `dataset` `development` `free` `list`
 
@@ -39,7 +39,7 @@
 > freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.
 
 
-🔤 **TypeScript** · ⭐ **460,738** · 🍴 **46,913**
+🔤 **TypeScript** · ⭐ **460,771** · 🍴 **46,916**
 
 🏷️ `careers` `certification` `community` `curriculum` `d3` `education`
 
@@ -49,7 +49,7 @@
 > :books: Freely available programming books
 
 
-🔤 **Python** · ⭐ **404,617** · 🍴 **67,467**
+🔤 **Python** · ⭐ **404,654** · 🍴 **67,468**
 
 🏷️ `books` `education` `hacktoberfest` `list` `resource`
 
@@ -59,7 +59,7 @@
 > The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
 
 
-🔤 **TypeScript** · ⭐ **397,164** · 🍴 **83,330**
+🔤 **TypeScript** · ⭐ **397,223** · 🍴 **83,351**
 
 🏷️ `ai` `assistant` `crustacean` `molty` `openclaw` `own-your-data`
 
@@ -69,7 +69,7 @@
 > Interactive roadmaps, guides and other educational content to help developers grow in their careers.
 
 
-🔤 **TypeScript** · ⭐ **374,832** · 🍴 **45,556**
+🔤 **TypeScript** · ⭐ **374,871** · 🍴 **45,557**
 
 🏷️ `angular-roadmap` `backend-roadmap` `blockchain-roadmap` `computer-science` `dba-roadmap` `developer-roadmap`
 
@@ -79,7 +79,7 @@
 > Skills for Real Engineers. Straight from my .agents directory.
 
 
-🔤 **Shell** · ⭐ **362,644** · 🍴 **30,665**
+🔤 **Shell** · ⭐ **363,750** · 🍴 **30,759**
 
 
 ### 9. [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted)
@@ -87,7 +87,7 @@
 > A list of Free Software network services and web applications which can be hosted on your own servers
 
 
-⭐ **351,692** · 🍴 **16,322**
+⭐ **352,023** · 🍴 **16,334**
 
 🏷️ `awesome` `awesome-list` `cloud` `free-software` `hosting` `privacy`
 
@@ -97,7 +97,7 @@
 > An agentic skills framework & software development methodology that works.
 
 
-🔤 **Shell** · ⭐ **346,238** · 🍴 **30,673**
+🔤 **Shell** · ⭐ **346,623** · 🍴 **30,711**
 
 🏷️ `ai` `brainstorming` `coding` `obra` `sdlc` `skills`
 
@@ -107,7 +107,7 @@
 > The definitive list that answers "I want to do X in Python, which tool should I use?"
 
 
-🔤 **Python** · ⭐ **343,714** · 🍴 **29,286**
+🔤 **Python** · ⭐ **343,939** · 🍴 **29,288**
 
 🏷️ `awesome` `awesome-list` `python` `python-frameworks` `python-libraries` `python-tools`
 
@@ -117,7 +117,7 @@
 > The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 
 
-🔤 **JavaScript** · ⭐ **332,333** · 🍴 **48,337**
+🔤 **JavaScript** · ⭐ **332,775** · 🍴 **48,405**
 
 🏷️ `ai-agents` `anthropic` `claude` `claude-code` `developer-tools` `llm`
 
@@ -127,7 +127,7 @@
 > DeepSeek Harness: Everything is a Plugin.
 
 
-🔤 **TypeScript** · ⭐ **303,075** · 🍴 **38,206**
+🔤 **TypeScript** · ⭐ **303,451** · 🍴 **38,253**
 
 🏷️ `ai-agents` `cordis` `dsh` `dsh-plugin`
 
@@ -137,7 +137,7 @@
 > Curated list of project-based tutorials
 
 
-🔤 **Python** · ⭐ **292,718** · 🍴 **36,996**
+🔤 **Python** · ⭐ **292,759** · 🍴 **37,001**
 
 🏷️ `beginner-project` `cpp` `golang` `javascript` `project` `python`
 
@@ -147,7 +147,7 @@
 > The agent that grows with you
 
 
-🔤 **Python** · ⭐ **278,338** · 🍴 **63,961**
+🔤 **Python** · ⭐ **278,610** · 🍴 **64,057**
 
 🏷️ `ai` `ai-agent` `ai-agents` `anthropic` `chatgpt` `claude`
 
@@ -157,7 +157,7 @@
 > Linux kernel source tree
 
 
-🔤 **C** · ⭐ **258,481** · 🍴 **66,992**
+🔤 **C** · ⭐ **258,588** · 🍴 **67,026**
 
 
 ### 17. [react/react](https://github.com/react/react)
@@ -165,7 +165,7 @@
 > The library for web and native user interfaces.
 
 
-🔤 **JavaScript** · ⭐ **251,744** · 🍴 **51,933**
+🔤 **JavaScript** · ⭐ **251,796** · 🍴 **51,936**
 
 🏷️ `declarative` `frontend` `javascript` `library` `react` `ui`
 
@@ -175,27 +175,27 @@
 > The open source coding agent.
 
 
-🔤 **Rust** · ⭐ **238,077** · 🍴 **33,041**
+🔤 **Rust** · ⭐ **238,394** · 🍴 **33,098**
 
 
-### 19. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
-
-> Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
-
-
-🔤 **TypeScript** · ⭐ **226,582** · 🍴 **11,814**
-
-🏷️ `ai` `ai-agents` `ai-crawler` `ai-scraping` `ai-search` `crawler`
-
-
-### 20. [stablyai/orca](https://github.com/stablyai/orca)
+### 19. [stablyai/orca](https://github.com/stablyai/orca)
 
 > Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 
 
-🔤 **TypeScript** · ⭐ **226,572** · 🍴 **14,800**
+🔤 **TypeScript** · ⭐ **228,565** · 🍴 **14,958**
 
 🏷️ `ade` `agent-ide` `ai-agents` `automation` `bot` `claude-code`
+
+
+### 20. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
+
+> Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+
+
+🔤 **TypeScript** · ⭐ **227,508** · 🍴 **11,863**
+
+🏷️ `ai` `ai-agents` `ai-crawler` `ai-scraping` `ai-search` `crawler`
 
 
 ---
@@ -208,4 +208,4 @@
 ![支付宝赞赏码](assets/alipay_qr.jpg)
 
 
-*最后更新: 2026-12-31 12:48:18*
+*最后更新: 2027-01-01 13:04:14*
